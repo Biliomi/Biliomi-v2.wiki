@@ -2,36 +2,6 @@ Welcome to the Biliomi wiki!
 
 *This wiki is a work in progress.*
 
-## About
-I tried many generic and Twitch bots out there, but none of them fully satisfied my needs.
-And since I am a programmer with needs I decided to build my own.
-
-**Features**
-* Viewer loyalty:
-  * Customizable Points system
-  * View time tracking
-  * Follower/Subscriber statistics
-  * Bits to points
-* RESTful Api
-* Customizable text-based commands
-* Spotify integration
-* Twitter integration
-* Stream Labs integration
-* Raid register (manual)
-* Donation register (manual or powered by Stream Labs)
-* Automated and customizable viewer greetings
-* Customizable Chat moderator
-* Basic raffle system
-* Chat quotes register
-* Chat games
-  * Adventures *Also known as Heists*
-  * The all-knowing Eightball
-  * Investments *Yeah that's new*
-  * Creative ways to die (!kill)
-  * Russian Roulette
-  * Slot Machine
-  * Tamagotchis
-
 Pull requests are always welcome, tho I must tell you I'm very picky.<br>
 Sidenote on pull requests: Your IDE might support editor config, or maybe there's a plugin.
 Use it, it's half of your work done for you

@@ -1,5 +1,5 @@
 Announcements are fixed messages posted in the chat. Think of them of an automatic news ticker.<br>
-Announcements can be posted at time intervals, after a set ammount of messages in the chat or a combination of both.
+Announcements can be posted at time intervals, after a set amount of messages in the chat or a combination of both.
 
 ## Available Commands
 ### !announcement add [message...]
