@@ -1,4 +1,4 @@
-The follower watch keeps track of your current followers.<br>
+The follower watch keeps track of your current and new (un)followers.
 
 > Note: Since Twitch does not yet have an event-like system for followers,
 > Biliomi is forced to actively poll for new followers.
