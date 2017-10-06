@@ -73,7 +73,7 @@ Biliomi is a command driven bot. This means that every and all interaction is do
 
 Commands always start with an exclamation mark (!).
 
-When a command requires arguments you can found out which ones and how by simply posting the base command.<br>
+When a command requires arguments you can find out which ones and how by simply posting the base command.<br>
 For instance: When you post `!announcement` in the chat, Biliomi will reply with `Usage: !announcement [add|remove|interval|minmsgs] [more...]`.
 
 ### The Console

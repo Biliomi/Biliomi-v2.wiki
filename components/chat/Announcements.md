@@ -10,8 +10,12 @@ Remove an announcement.<br>
 Removing announcements is done by id. Biliomi wil append this id to the message when posting it in the chat.
 
 ### !announcement interval [amount of minutes]
+`Default setting: 5`
+
 Set the amount of time that has to have ellapsed before posting the next announcement.
 
 ### !announcement minmsgs [amount of messages]
+`Default setting: 10`
+
 Set the minimum of chat messages (by users other than Biliomi himself) to have to have been posted in the chat before posting the next announcement. 
 
