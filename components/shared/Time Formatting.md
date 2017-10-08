@@ -34,8 +34,8 @@ s      | second of minute            | number       | 55
 S      | fraction of second          | number       | 978
 z      | time zone                   | text         | Pacific Standard Time; PST
 Z      | time zone offset/id         | zone         | -0800; -08:00; America/Los_Angeles
-'      | escape for text             | delimiter    |
-''     | single quote                | literal      |'
+'      | escape for text             | delimiter    | 'T
+''     | single quote                | literal      | '
 
 Examples:
 
