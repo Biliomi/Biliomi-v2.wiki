@@ -5,11 +5,14 @@ and it can sync the game, you are currently playing on Steam to your Twitch chan
 > To set this up start Biliomi in update mode and follow the instructions in the console.
 
 ## Available Commands
-### !steam autogameupdate [on or off]
+### !steam autogamesync [on or off]
 `Default setting: off`
 
 Enable or disable the automatic sync of Games your playing on Steam to Twitch.<br>
 *Updates only occur when the stream is live.*
+
+### !steam syncnow
+Call Steam game to Twitch synchronization to run immediately.
 
 ## Available Console Commands
 ### /importsteamlibrary
