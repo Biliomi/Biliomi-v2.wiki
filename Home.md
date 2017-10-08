@@ -23,18 +23,25 @@ Use it, it's half of your work done for you
 ### Installation
 Read these instructions carefully, tldr; == No support :D
 
+Prerequisites:
+* Your Twitch channel.
+* A Twitch account for the bot.<br>
+Since Biliomi will have to be able to chat and moderate in your chat it needs an account the be able to do so.
+
+Installation
+
 1. Make sure you have the latest version of [Java 8](https://www.java.com/en/download/) or higher installed.
 1. Grab the latest version from [the releases page](https://github.com/Juraji/Biliomi/releases).
 1. Open the downloaded archive and unpack the `Biliomi v3` directory to where you want to installation to reside.
 1. Open the file explorer and navigate to the location in which you've unpacked the downloaded archive.
 1. Copy the directory `default-config` to `config`.
-1. Open up `./config/core.yml` in your favorite text editor.
-  * Fill in all the settings as described.
-  * Settings under `integrations:` are optional and may be left to `null` if you do not wish to use the intergrations.
-1. Run Biliomi. *Biliomi will initially be set to installation mode.*
-  1. Run (double-click) the appropriate runner for your system:
-    * On Windows: `start-biliomi.bat`
-    * On Linux/MacOS: `start-biliomi.sh`
+1. Open up `./config/core.yml` in your favorite text editor.<br>
+  a. Fill in all the settings as described.<br>
+  b. Settings under `integrations:` are optional and may be left to `null` if you do not wish to use the intergrations.
+1. Run Biliomi. *Biliomi will initially be set to installation mode.*<br>
+  To run Biliomi start (double-click) the appropriate runner for your system:<br>
+    On Windows: `start-biliomi.bat`<br>
+    On Linux/MacOS: `start-biliomi.sh`
 1. Follow any instructions in the console to fully set up Biliomi.
 1. On successful setup Biliomi will immediately connect to Twitch and start listening for commands.
 1. Wait for Biliomi to finish follower and subscriber updates and exit Biliomi by typing `/exit` in the console.
@@ -45,13 +52,16 @@ Read these instructions carefully, tldr; == No support :D
 *Type `!mute` in the console or chat to enable chatter.*
 
 ### Updating
+Biliomi now has an automated update. The update takes care of step 1 to 3 for you.
+
 1. Grab the latest version from [the releases page](https://github.com/Juraji/Biliomi/releases).
 1. Shut down any currently running instance of Biliomi.
 1. Unpack the downloaded archive into the final location, from which you like to run Biliomi, overwriting all files.
-1. Compare all config files within `default-config` with the files in the existing `config` directory. Tedious, I know... But one can only do so much.
-1. Open up `./config/core.yml` in your favorite text editor.
-  * Update any setting that needs to be changed. Like added features.
-  * Set `updateMode` to `UPDATE`.
+1. Compare all config files within `default-config` with the files in the existing `config` directory.<br>
+Tedious, I know... But one can only do so much. The release notes will always contain a note about changed settings.
+1. Open up `./config/core.yml` in your favorite text editor.<br>
+  a. Update any setting that needs to be changed. Like added features.<br>
+  b. Set `updateMode` to `UPDATE`.
 1. Start Biliomi again.
 1. Keep an eye out, Biliomi might have some questions for you.
 1. Wait for Biliomi to fully start
