@@ -27,3 +27,14 @@ For instance a user cheeres 500 bits:
 * With a multiplier of `0.5`: 250 points will be handed out.
 * With a multiplier of `1`: 500 points will be handed out.
 * With a multiplier of `3`: 1500 points will be handed out.
+
+### !bitstemplates notice [message...]
+Change the notice, posted in the chat, when a user cheeres bits.
+
+### !bitstemplates payouttocheerer [message...]
+Change the notice, posted in the chat, when a payout occurs to a cheerer.<br>
+*This notice works in conjunction with the notice message.*
+
+### !bitstemplates payouttochatters [message...]
+Change the notice, posted in the chat, when a payout occurs to the chatters.<br>
+*This notice works in conjunction with the notice message.*
