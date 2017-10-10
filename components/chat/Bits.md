@@ -29,12 +29,21 @@ For instance a user cheeres 500 bits:
 * With a multiplier of `3`: 1500 points will be handed out.
 
 ### !bitstemplates notice [message...]
-Change the notice, posted in the chat, when a user cheeres bits.
+Change the notice, posted in the chat, when a user cheeres bits.<br>
+The notice supports the following replacement keys:
+* `username`: The display name of the user cheering bits.
+* `amount`: The amount of bits being cheered.
 
 ### !bitstemplates payouttocheerer [message...]
 Change the notice, posted in the chat, when a payout occurs to a cheerer.<br>
-*This notice works in conjunction with the notice message.*
+*This notice works in conjunction with the notice message.*<br>
+The notice supports the following replacement keys:
+* `username`: The display name of the user cheering bits.
+* `payout`: The amount of points being payed out.
 
 ### !bitstemplates payouttochatters [message...]
 Change the notice, posted in the chat, when a payout occurs to the chatters.<br>
-*This notice works in conjunction with the notice message.*
+*This notice works in conjunction with the notice message.*<br>
+The notice supports the following replacement keys:
+* `username`: The username of the new follower.
+* `points`: The amount of points being paid out to the following user.
