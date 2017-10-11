@@ -13,14 +13,14 @@ List donations from a specific user.
 ### !donations remove [donation id]
 Remove a specific donation.
 
-### Usage: !donations setstreamlabsnotice [message...]
-Set the notice to post in the chat when a new donation is registered via !donation add.<br>
+### Usage: !donations setexternalnotice [message...]
+Set the notice to post in the chat when a new donation is registered manually.<br>
 The notice supports the following replacement keys:
 * `username`: The username of the donator.
 * `donation`: The "donation" entered when registering.
 
-### !donations setstreamlabsnotice [message... or OFF to disable]
-Set the notice to post in the chat when a new donation is registered via Stream Labs.<br>
+### !donations setexternalnotice [message... or OFF to disable]
+Set the notice to post in the chat when a new donation is registered automatically (E.g. Via Stream Labs).<br>
 The notice supports the following replacement keys:
 * `username`: The username of the donator.
 * `points`: The amount of points being paid out to the donator.<br>
