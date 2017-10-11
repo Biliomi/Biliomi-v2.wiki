@@ -2,9 +2,6 @@ Biliomi can respond when users cheer bits in your channel.<br>
 By default Biliomi will respond to bits by stating who and how much has been cheered.<br>
 But it's also possible to hand out points to the cheerer or even all current viewers.
 
-> Note: Currently the only way to edit the bits notice is via ./l10n/BitsComponent.properties.
-> These notices will become templates, editable by commands in the future.
-
 ## Available Commands
 ### !bitstopoints enable [on or off]
 `Default setting: On`
