@@ -1,7 +1,8 @@
 Biliomi can give viewers information from your spotify account, like which song currently is playing or even song requests.
 
 > Note: These commands only work proper when you've set up the Spotify integration.
-> In order to set this up start Biliomi in update mode and follow the instructions in the console.
+> Please read the instructions on [the Integrations page](https://github.com/Juraji/Biliomi/wiki/Integrations)
+> for more information.
 
 To enable song requests you wqill have to link up a Spotify playlist to Biliomi.<br>
 When a user successfully requests a song it will get added to this playlist for you to play.

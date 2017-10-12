@@ -1,7 +1,8 @@
 Biliomi can update your Twittetr with current game info or even listen for tweets and respond in the chat.
 
-> Note: These functions only work proper when you've set up the Twitter integration.<br>
-> To set this up start Biliomi in update mode and follow the instructions in the console.
+> Note: These functions only work proper when you've set up the Twitter integration.
+> Please read the instructions on [the Integrations page](https://github.com/Juraji/Biliomi/wiki/Integrations)
+> for more information.
 
 > Note: The Tweet listen function is meant to be used for showing gratitude to users
 > tweeting out the stream or even mentioning it.

@@ -2,7 +2,8 @@ The Steam integration is capable of importing your Steam library for use in the 
 and it can sync the game, you are currently playing on Steam to your Twitch channel.
 
 > Note: These functions only work proper if you've got the Steam integration set up.
-> To set this up start Biliomi in update mode and follow the instructions in the console.
+> Please read the instructions on [the Integrations page](https://github.com/Juraji/Biliomi/wiki/Integrations)
+> for more information.
 
 ## Available Commands
 ### !steam autogamesync [on or off]
