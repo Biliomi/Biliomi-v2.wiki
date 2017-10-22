@@ -3,7 +3,6 @@ When enabled achievements are recorded and stated in the chat when chatters comp
 The following games support achievements:
 * Adventures
 * Creative Murders
-* Investments
 * Roulette
 * Slot Machine
 * Tamagotchi
