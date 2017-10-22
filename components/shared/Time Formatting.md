@@ -1,6 +1,6 @@
 Biliomi utilizes a centralized service for the formatting of time and dates.
 
-Translations and formats can be edited in `./l10n/TimeFormatter.properties`.<br>
+Translations and formats can be edited in `./i18n/TimeFormatter.properties`.<br>
 Most of time quantities will be written in order of magnitude as follows:<br>
 *These notations take multiplicity in account and ommit 0-values.*
 
@@ -8,7 +8,7 @@ Most of time quantities will be written in order of magnitude as follows:<br>
 * Quantities of time under a month will be written as `XX days, XX hours, XX minutes`
 * Quantities of time over a month will be written as `XX years, XX months, XX days`
 
-Dates and dates with time are always formatted as described in the l10n file.<br>
+Dates and dates with time are always formatted as described in the i18n file.<br>
 A reference to formatting can be found below.
 
 Symbol | Meaning                     | Presentation | Examples
