@@ -122,7 +122,7 @@ RestFilterDirective spec:
 > Then serialized and appended to the endpoint it should look something like:
 > ```text
 > http://localhost:30000/api/core/users?filter=%5B%7B%0D%0A%20%20%20%20Property%3A%20%22Username%22%2C%0D%0A%20%20%20%20Operator%3A%20%22CONTAINS%22%2C%0D%0A%20%20%20%20Value%3A%20%22abc%22%2C%0D%0A%20%20%20%20Negative%3A%20false%2C%0D%0A%20%20%20%20OrPrevious%3A%20false%0D%0A%7D%2C%0D%0A%7B%0D%0A%20%20%20%20Property%3A%20%22Moderator%22%2C%0D%0A%20%20%20%20Operator%3A%20%22EQUALS%22%2C%0D%0A%20%20%20%20Value%3A%20true%2C%0D%0A%20%20%20%20Negative%3A%20false%2C%0D%0A%20%20%20%20OrPrevious%3A%20false%0D%0A%7D%2C%0D%0A%7B%0D%0A%20%20%20%20Property%3A%20%22Points%22%2C%0D%0A%20%20%20%20Operator%3A%20%22LESSER_THAN%22%2C%0D%0A%20%20%20%20Value%3A%201000000%2C%0D%0A%20%20%20%20Negative%3A%20true%2C%0D%0A%20%20%20%20OrPrevious%3A%20true%0D%0A%7D%5D
-> or with a query http://localhost:30000/api/core/users?filter=Username%20=%20juraji
+> or with a query http://localhost:30000/api/core/users?filter=Username%20~%20abc%20and%20Moderator%20=%20true%20or%20Points%20!<%201000000
 > ```
 
 Now just for fun, let's add all of these together:
