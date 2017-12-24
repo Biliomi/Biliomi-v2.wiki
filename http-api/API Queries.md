@@ -39,7 +39,7 @@ All users in group "Viewer" with a recorded time higher than 0 or users with poi
 All Commands with one of the aliasses containing "test"                                            | aliasses ~ test
 
 ## Special values
-Special values, like a booleans (true, false) and numbers, are always matched by their meaning.<br>
+Special values, like null, boolean (true, false) and numbers, are always matched by their meaning.<br>
 If you want to match the actual word put the value within double quotes, e.g. "true" or "123".
 
 Dates should be written as (the start of) ISO 8601 strings, e.g. 2017-12-23 or 2017-12-23T23:45.<br>
