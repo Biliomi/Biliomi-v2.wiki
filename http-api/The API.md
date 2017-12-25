@@ -12,22 +12,48 @@ and how to use them.
 *The smart guys out there might be able to match the interfaces in `Biliomi.ts` to element-tags in the `aplication.wadl`... hint.... hint...*
 
 ### Authentication
-You need proper authentication in order to be able to use the api.
+You need proper authentication in order to be able to use the api.<br>
+*I (Juraji) strongly recommend using SSL if you are going to make the panel available on the internet. But I don't need to tell you that... Right?!*
 
 You can add api users via the console. Type `/help` in Biliomi's console and check the commands starting with "/api".<br>
-*Note that you can only add users known by Biliomi which are either channel owners or moderators.*
+*Note that you can only add Twitch users known by Biliomi and either channel owners or moderators.*<br>
+*Upon adding a api user, you will be asked to enter a password for that specific user, this password is for them (or you) to log in to the panel.*
 
-Authenticate on the api sending a POST request to the `/auth/login` enpoints with a RestAuthorizationRequest json object as body.
-This will get you a Json Web Token, put this in the `Authorization` header and start hitting the other endpoints.<br>
-*Note that this token lasts for a limited time. Biliomi will respond with error code 400 when your token is invalid, this means you'll have to authenticate again.*<br>
-*I'm still working out a nice refresh token-like structure for you guys.*
+**Initial Authentication**
+
+Authenticate on the api sending a POST request to the `/auth/login` enpoints with a `RestAuthorizationRequest` json object as body.
+If there's an error authenticating Biliomi will return a `RestAuthorizationResponse` object containing the error message.
+If all goes well Biliomi will return a `RestAuthorizationResponse` object containing an authorization token, a refresh token and the message "Login OK".<br>
+Put the authorization token in the HTTP `Authorization` header with any request to the api. Store the refresh token in a SAFE location,
+away from the world.<br>
+*Note that the authorization token lasts for a limited time (1 hour).*<br>
+*Note that the refresh token lasts for a less limited time (30 days).*<br>
+*Biliomi will respond with error code 400 when your authorization token is invalid, this means you'll have to refresh your token or authenticate again.*<br>
+
+**Refreshing a token**
+
+POST the refresh token, received by authentication or a previous refresh, wrapped in a `RestRefreshTokenRequest`.
+If the refresh token is (still) valid Biliomi will respond with a `RestAuthorizationResponse` containing a new set of tokens.<br>
+Rinse and repeat...
+
+**The `/api/events` endpoint**
+
+The `/api/events` endpoint (just this one, not it's children) is an [EventSource](https://developer.mozilla.org/nl/docs/Web/API/EventSource) endpoint.<br>
+Since the standard implementation of EventSource does not support HTTP headers, authorization is slightly different, in order to guarantee your token staying safe on SSL connections.
+
+Get a "short lived token" by performing a GET request on `/api/events/token`, like you would do on any other endpoint.<br>
+Biliomi will respond with a `RestAuthorizationResponse` containing a random token that will be valid within the next 10 seconds after creation.<br>
+Now create the EventSource on the `/api/events` endpoint and append the token as query parameter "token", f.e. `http://localhost:30000/api/events?token=XXXXXXXXXXXXXXXXXXXX`.<br>
+*Be sure to connect the EventSource as soon as possible after retrieving the short lived token, it is after all short lived.*<br>
+*As soon as the EventSource connects the short lived token will expire.*<br>
+*Once connected a token is no longer needed for the EventSource, since it is a streaming connection.*
 
 ## Lists
 GET endpoints without parameters (id `restGetEntities` in application.wadl) support sorting, filtering and limiting output.<br>
 *Feel free to mix and match these query parameters to get the result just as you like it.*
 
 ### Limiting
-Supply `limit` query parameter with an integer value to limit the list length returned by Biliomi.
+Supply the `limit` query parameter with an integer value to limit the list length returned by Biliomi.
 
 > Example:<br>
 > 
